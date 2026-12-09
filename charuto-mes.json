@@ -1,22 +1,22 @@
 {
-  "ativo": true,
-  "mes": "Dezembro 2026",
-  "nome": "Gran Honduras Azteca Aguilas",
-  "pais": "Honduras",
-  "nota": 9.3,
-  "faixa": 2,
-  "harmonizacao": {
-    "pt": "Whisky ou café",
-    "en": "Whisky or coffee",
-    "es": "Whisky o café",
-    "fr": "Whisky ou café",
-    "it": "Whisky o caffè"
-  },
-  "frase": {
-    "pt": "Capa Maduro feita em Honduras. Notas de couro, nozes e café.",
-    "en": "Maduro wrapper made in Honduras. Notes of leather, nuts and coffee.",
-    "es": "Capa Maduro hecha en Honduras. Notas de cuero, nueces y café.",
-    "fr": "Cape Maduro fabriquée au Honduras. Notes de cuir, de noix et de café.",
-    "it": "Fascia Maduro fatta in Honduras. Note di cuoio, noci e caffè."
-  }
+"ativo": true,
+"mes": "Dezembro 2026",
+"nome": "Gran Honduras Azteca Aguilas",
+"pais": "Honduras",
+"nota": 9.3,
+"faixa": 2,
+"harmonizacao": {
+"pt": "Whisky ou café",
+"en": "Whisky or coffee",
+"es": "Whisky o café",
+"fr": "Whisky ou café",
+"it": "Whisky o caffè"
+},
+"frase": {
+"pt": "Capa Maduro feita em Honduras. Notas de couro, nozes e café.",
+"en": "Maduro wrapper made in Honduras. Notes of leather, nuts and coffee.",
+"es": "Capa Maduro hecha en Honduras. Notas de cuero, nueces y café.",
+"fr": "Cape Maduro fabriquée au Honduras. Notes de cuir, de noix et de café.",
+"it": "Fascia Maduro fatta in Honduras. Note di cuoio, noci e caffè."
+}
 }
