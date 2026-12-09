@@ -1,6 +1,6 @@
 // Service Workers
 // A versão é atualizada automaticamente pelo deploy.yml
-const CACHE_VERSION = '09.12.2026-0000'; // O robô vai mudar isso
+const CACHE_VERSION = '09.12.2026-0910'; // O robô vai mudar isso
 const CACHE_NAME = `meucharuto-mes-${CACHE_VERSION}`;
 
 // Arquivos guardados na instalação (caminhos relativos funcionam em /meucharuto-mes/)
