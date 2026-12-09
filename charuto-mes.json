@@ -1,22 +1,22 @@
 {
   "ativo": true,
   "mes": "Dezembro 2026",
-  "nome": "Don Blend 60 Limited Edition",
+  "nome": "Gran Honduras Azteca Aguilas",
   "pais": "Honduras",
   "nota": 9.3,
-  "faixa": 1,
+  "faixa": 2,
   "harmonizacao": {
-    "pt": "Rum envelhecido ou café",
-    "en": "Aged rum or coffee",
-    "es": "Ron añejo o café",
-    "fr": "Rhum vieux ou café",
-    "it": "Rum invecchiato o caffè"
+    "pt": "Whisky ou café",
+    "en": "Whisky or coffee",
+    "es": "Whisky o café",
+    "fr": "Whisky ou café",
+    "it": "Whisky o caffè"
   },
   "frase": {
-    "pt": "Feito em Honduras com técnica cubana. Notas de madeira, couro e café.",
-    "en": "Made in Honduras with Cuban technique. Notes of wood, leather and coffee.",
-    "es": "Hecho en Honduras con técnica cubana. Notas de madera, cuero y café.",
-    "fr": "Fabriqué au Honduras avec une technique cubaine. Notes de bois, de cuir et de café.",
-    "it": "Fatto in Honduras con tecnica cubana. Note di legno, cuoio e caffè."
+    "pt": "Capa Maduro feita em Honduras. Notas de couro, nozes e café.",
+    "en": "Maduro wrapper made in Honduras. Notes of leather, nuts and coffee.",
+    "es": "Capa Maduro hecha en Honduras. Notas de cuero, nueces y café.",
+    "fr": "Cape Maduro fabriquée au Honduras. Notes de cuir, de noix et de café.",
+    "it": "Fascia Maduro fatta in Honduras. Note di cuoio, noci e caffè."
   }
 }
