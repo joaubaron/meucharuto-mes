@@ -4,6 +4,14 @@
   "nome": "Don Blend 60 Limited Edition",
   "pais": "Honduras",
   "nota": 9.3,
+  "faixa": 1,
+  "harmonizacao": {
+    "pt": "Rum envelhecido ou café",
+    "en": "Aged rum or coffee",
+    "es": "Ron añejo o café",
+    "fr": "Rhum vieux ou café",
+    "it": "Rum invecchiato o caffè"
+  },
   "frase": {
     "pt": "Feito em Honduras com técnica cubana. Notas de madeira, couro e café.",
     "en": "Made in Honduras with Cuban technique. Notes of wood, leather and coffee.",
