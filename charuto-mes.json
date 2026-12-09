@@ -1,22 +1,22 @@
 {
   "ativo": true,
   "mes": "Dezembro 2026",
-  "nome": "Gran Honduras Azteca Aguilas",
-  "pais": "Honduras",
-  "nota": 9.3,
-  "faixa": 2,
+  "nome": "Jamm Churchill Premium",
+  "pais": "Brasil",
+  "nota": 7.6,
+  "faixa": 1,
   "harmonizacao": {
-    "pt": "Whisky ou café",
-    "en": "Whisky or coffee",
-    "es": "Whisky o café",
-    "fr": "Whisky ou café",
-    "it": "Whisky o caffè"
+    "pt": "Rum ou café",
+    "en": "Rum or coffee",
+    "es": "Ron o café",
+    "fr": "Rhum ou café",
+    "it": "Rum o caffè"
   },
   "frase": {
-    "pt": "Feito em Honduras. Notas de couro, nozes e café.",
-    "en": "Made in Honduras. Notes of leather, nuts and coffee.",
-    "es": "Hecha en Honduras. Notas de cuero, nueces y café.",
-    "fr": "Fabriquée au Honduras. Notes de cuir, de noix et de café.",
-    "it": "Fatta in Honduras. Note di cuoio, noci e caffè."
+    "pt": "Feito no Brasil. Fluxo leve e sabor adocicado.",
+    "en": "Made in Brazil. Light draw and sweet flavor.",
+    "es": "Hecho en Brasil. Tiro ligero y sabor dulce.",
+    "fr": "Fait au Brésil. Tirage léger et goût sucré.",
+    "it": "Fatto in Brasile. Tiraggio leggero, gusto dolce."
   }
 }
