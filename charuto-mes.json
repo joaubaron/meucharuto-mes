@@ -1,22 +1,22 @@
 {
   "ativo": true,
   "mes": "Dezembro 2026",
-  "nome": "Jamm D'Médici",
+  "nome": "Dannemann Torpedo 52 Mata Fina",
   "pais": "Brasil",
-  "nota": 8.5,
-  "faixa": 2,
+  "nota": 9.0,
+  "faixa": 1,
   "harmonizacao": {
-    "pt": "Rum ou vinho do Porto",
-    "en": "Rum or Port wine",
-    "es": "Ron o vino de Oporto",
-    "fr": "Rhum ou vin de Porto",
-    "it": "Rum o vino Porto"
+    "pt": "Café ou rum",
+    "en": "Coffee or rum",
+    "es": "Café o ron",
+    "fr": "Café ou rhum",
+    "it": "Caffè o rum"
   },
   "frase": {
-    "pt": "Feito na Bahia. Envelhecido 6 anos em barril de carvalho.",
-    "en": "Made in Bahia. Aged 6 years in oak barrels.",
-    "es": "Hecho en Bahía. Añejado 6 años en barricas de roble.",
-    "fr": "Fait à Bahia. Vieilli 6 ans en fûts de chêne.",
-    "it": "Fatto a Bahia. Invecchiato 6 anni in botti di rovere."
+    "pt": "Feito na Bahia. Edição limitada com tabaco Mata Fina.",
+    "en": "Made in Bahia. Limited edition with Mata Fina tobacco.",
+    "es": "Hecho en Bahía. Edición limitada con tabaco Mata Fina.",
+    "fr": "Fait à Bahia. Édition limitée au tabac Mata Fina.",
+    "it": "Fatto a Bahia. Edizione limitata con tabacco Mata Fina."
   }
 }
