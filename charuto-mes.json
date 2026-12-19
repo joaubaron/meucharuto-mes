@@ -1,22 +1,22 @@
 {
   "ativo": true,
   "mes": "Dezembro 2026",
-  "nome": "Jamm Churchill Premium",
+  "nome": "Jamm D'Médici",
   "pais": "Brasil",
-  "nota": 8.6,
-  "faixa": 1,
+  "nota": 8.5,
+  "faixa": 2,
   "harmonizacao": {
-    "pt": "Rum ou café",
-    "en": "Rum or coffee",
-    "es": "Ron o café",
-    "fr": "Rhum ou café",
-    "it": "Rum o caffè"
+    "pt": "Rum ou vinho do Porto",
+    "en": "Rum or Port wine",
+    "es": "Ron o vino de Oporto",
+    "fr": "Rhum ou vin de Porto",
+    "it": "Rum o vino Porto"
   },
   "frase": {
-    "pt": "Feito no Brasil. Fluxo leve e sabor adocicado.",
-    "en": "Made in Brazil. Light draw and sweet flavor.",
-    "es": "Hecho en Brasil. Tiro ligero y sabor dulce.",
-    "fr": "Fait au Brésil. Tirage léger et goût sucré.",
-    "it": "Fatto in Brasile. Tiraggio leggero, gusto dolce."
+    "pt": "Feito na Bahia. Envelhecido 6 anos em barril de carvalho.",
+    "en": "Made in Bahia. Aged 6 years in oak barrels.",
+    "es": "Hecho en Bahía. Añejado 6 años en barricas de roble.",
+    "fr": "Fait à Bahia. Vieilli 6 ans en fûts de chêne.",
+    "it": "Fatto a Bahia. Invecchiato 6 anni in botti di rovere."
   }
 }
